@@ -1,0 +1,1 @@
+_Footer: dr-scratching is a free resource, and not a paid resource like many out there. If you're willing to support the creator, please check out: https://buymeacoffee.com/dreamresources! Anything helps!_
