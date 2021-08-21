@@ -1,6 +1,6 @@
 ![Banner](https://i.iodine.gg/cjge3.png)
 
-# dr-scratching
+# Welcome
 Hello, and welcome to **dr-scratching**! This is an ESX resource for FiveM which lets you scratch tickets which'll let you win stuff (or nothing)! A ticket is a simple usable item. So you can for example give a scratch ticket every couple of hours, orrrr you can just sell them in shops orr maybe you can even configure it that you can just find them? Do whatever you want with them!
 
 dr-scratching is made in a way that you can completely customize it. You can change the prices, win chances, and much more!
