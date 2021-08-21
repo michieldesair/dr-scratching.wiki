@@ -35,3 +35,5 @@ All you have to do is make sure that the `price_is_item` is equals to `true` and
 * `item_name` is the name which is given. So which you use in the `/giveitem`. (e.g. "scratch_ticket")
 * `item_label` is the label, so what will be shown ON the ticket as price (e.g. "Scratch Ticket")
 * `item_amount` is the amount of items you'll receive if you win! (e.g. 3 breads)
+
+NOTE: Current version does not check for weight yet. It'll just give the items anyway as it would be you know a bit harsh if say you won a gun and you could not get it because your inventory is full. Maybe I will add an option to still enable it somehow!
