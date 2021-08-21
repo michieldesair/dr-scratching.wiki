@@ -1,4 +1,4 @@
-## How to install dr-resources?
+### How to install dr-resources?
 
 _If you want to make a installation guide which can be displayed in here? Let me know!_
 
