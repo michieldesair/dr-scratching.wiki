@@ -5,7 +5,7 @@ Yeah that's right. You can choose what price the player can get and how much cha
 
 The chance is determined by ALL the chances combined and the chance of a single price compared to the combined chance. Pretty hard to explain. Lets say you have 7 prices each having a chance of 20. 7 x 20 is 140. Now each price will have a 20/140 chance of winning. Now if you add let's say an 8th price with a 70 chance. Now the total will be 210. And you'll have a 70/210 chance of winning. You could technically total everything to a 100 and calculate it easier but that's up to you and not necessary! 
 
-Head over to the `Config.lua` file! Here is all the prices which will be used. You can add as many prices as you want. Just make sure the correct preset logic is being followed:
+Head over to the `Config.lua` file! Here is all the prices which will be used. You can add as many prices as you want. Just make sure the correct preset logic is being followed, order does not matter:
 ```lua
 Common = {
     chance = 20,
