@@ -20,7 +20,9 @@ Common = {
       }
     }
 },
-``` 
+```
+
+Note: The last object should NOT have a `,` at the end. 
 
 ### Money Price
 You want the price to be moneys? Great! Change the `price_is_item` into `false`! It'll ignore whatever is put into the item slots and it will just give you a money price.
