@@ -29,4 +29,4 @@ dr-scratching is made in a way that you can completely customize it. You can cha
 * Required scratching surface which has to be removed in order for price to be detected
 * Debug mode
 * Win chances, prices & messages of prices
-* Webhooks: see only wins, only losses or maybe both?!
+* Webhooks: see only wins, only losses or maybe both?
