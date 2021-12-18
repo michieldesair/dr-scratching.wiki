@@ -19,6 +19,7 @@ dr-scratching is made in a way that you can completely customize it. You can cha
 * Built-in cooldown system, gamble responsible kids. Can be disabled!
 * Lightweight resource!
 * Version checks. Keep your stuff up-to-date, that's dangerous 😦 
+* Webhooks
 ### Config
 * Language
 * Cooldown timer (can be set to 0, so disabled)
@@ -28,4 +29,4 @@ dr-scratching is made in a way that you can completely customize it. You can cha
 * Required scratching surface which has to be removed in order for price to be detected
 * Debug mode
 * Win chances, prices & messages of prices
-* WEBHOOKS!
+* Webhooks: see only wins, only losses or maybe both?!
