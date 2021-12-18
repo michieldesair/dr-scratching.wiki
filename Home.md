@@ -1,5 +1,5 @@
 ![Banner](https://i.iodine.gg/cjge3.png)
-This is the ESX repository. Looking for the QBCore version? Click Me!
+This is the ESX repository. Looking for the QBCore version? [Click Me](https://github.com/xDreamLand/dr-scratching-qbcore/)!
 
 # Welcome
 Hello, and welcome to **dr-scratching**!
