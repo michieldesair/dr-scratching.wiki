@@ -1,6 +1,5 @@
 Discord's built in Webhooks function as an easy way to get automated messages and data updates sent to a text channel in your server.
 
-# Adding a webhook
 ### Discord
 1. Head over to your Discord Server
 2. Create a channel where you want your messages to be send in. You can ofcourse choose the visibility settings yourself. Only FiveM names and identifiers will be shared. 
